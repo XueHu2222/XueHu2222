@@ -29,7 +29,7 @@ I'm a second-year student at Hz University.
 
 ---
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-410%20hrs%2021%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-416%20hrs%2011%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-6.20%20million%20lines%20of%20code-blue?style=flat)
 
@@ -39,11 +39,11 @@ I'm a second-year student at Hz University.
 🕑︎ Time Zone: Europe/Amsterdam
 
 💬 Programming Languages: 
-C#                       16 hrs 13 mins      █████████████░░░░░░░░░░░░   51.58 % 
-Markdown                 6 hrs 17 mins       █████░░░░░░░░░░░░░░░░░░░░   20.03 % 
-Other                    5 hrs 24 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.21 % 
-TypeScript               1 hr 38 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.20 % 
-Python                   48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.58 % 
+C#                       15 hrs 15 mins      ████████████░░░░░░░░░░░░░   47.59 % 
+Markdown                 5 hrs 38 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.62 % 
+Other                    4 hrs 42 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.67 % 
+Python                   3 hrs 44 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.67 % 
+TypeScript               1 hr 31 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.75 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -59,5 +59,5 @@ Java                     1 repo              ██░░░░░░░░░�
 
 
 
- Last Updated on 10/12/2026 11:53:22 UTC
+ Last Updated on 11/12/2026 12:37:03 UTC
 <!--END_SECTION:waka-->
