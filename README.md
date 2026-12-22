@@ -39,11 +39,11 @@ I'm a second-year student at Hz University.
 🕑︎ Time Zone: Europe/Amsterdam
 
 💬 Programming Languages: 
-C#                       15 hrs 13 mins      █████████████░░░░░░░░░░░░   51.29 % 
-Markdown                 7 hrs 51 mins       ███████░░░░░░░░░░░░░░░░░░   26.47 % 
-Other                    4 hrs 11 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.12 % 
-TypeScript               1 hr 4 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.61 % 
-JSON                     36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.04 % 
+C#                       13 hrs 22 mins      ████████████░░░░░░░░░░░░░   49.72 % 
+Markdown                 6 hrs 59 mins       ██████░░░░░░░░░░░░░░░░░░░   25.97 % 
+Other                    3 hrs 23 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.58 % 
+TypeScript               1 hr 48 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.71 % 
+JSON                     28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.77 % 
 ```
 
 **I Mostly Code in TypeScript** 
@@ -59,5 +59,5 @@ Java                     1 repo              ██░░░░░░░░░�
 
 
 
- Last Updated on 21/12/2026 02:57:10 UTC
+ Last Updated on 22/12/2026 04:42:03 UTC
 <!--END_SECTION:waka-->
