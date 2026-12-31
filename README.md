@@ -29,7 +29,7 @@ I'm a second-year student at Hz University.
 
 ---
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-467%20hrs%2059%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-469%20hrs%203%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-6.20%20million%20lines%20of%20code-blue?style=flat)
 
@@ -39,10 +39,10 @@ I'm a second-year student at Hz University.
 🕑︎ Time Zone: Europe/Amsterdam
 
 💬 Programming Languages: 
-Other                    10 hrs 59 mins      ██████████████░░░░░░░░░░░   56.04 % 
-C#                       4 hrs 13 mins       █████░░░░░░░░░░░░░░░░░░░░   21.53 % 
-Markdown                 3 hrs 58 mins       █████░░░░░░░░░░░░░░░░░░░░   20.30 % 
-TypeScript               24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.12 % 
+Other                    7 hrs 49 mins       ███████████████░░░░░░░░░░   58.07 % 
+Markdown                 2 hrs 36 mins       █████░░░░░░░░░░░░░░░░░░░░   19.44 % 
+C#                       2 hrs 36 mins       █████░░░░░░░░░░░░░░░░░░░░   19.42 % 
+TypeScript               24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.06 % 
 JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 ```
 
@@ -59,5 +59,5 @@ Java                     1 repo              ██░░░░░░░░░�
 
 
 
- Last Updated on 30/12/2026 03:59:06 UTC
+ Last Updated on 31/12/2026 04:07:49 UTC
 <!--END_SECTION:waka-->
